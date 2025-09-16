@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Classic White T-Shirt",
+    "description": "A timeless white tee for everyday wear.",
+    "price": 499,
+    "category": "men",
+    "tags": ["trending", "new-arrivals"],
+    "size": "M",
+    "stock": 120,
+    "images": ["https://images.unsplash.com/photo-1512436991641-6745cdb1723f"]
+  },
+  {
+    "name": "Slim Fit Jeans",
+    "description": "Stylish denim jeans designed for comfort.",
+    "price": 999,
+    "category": "men",
+    "tags": ["new-arrivals"],
+    "size": "L",
+    "stock": 80,
+    "images": ["https://images.unsplash.com/photo-1503342452485-86a097568a14"]
+  },
+  {
+    "name": "Summer Dress",
+    "description": "Light and breezy floral dress perfect for summer days.",
+    "price": 1250,
+    "category": "women",
+    "tags": ["trending"],
+    "size": "S",
+    "stock": 60,
+    "images": ["https://images.unsplash.com/photo-1517841905240-472988babdf9"]
+  },
+  {
+    "name": "Kids Red Hoodie",
+    "description": "Warm hoodie for kids with playful prints.",
+    "price": 650,
+    "category": "kids",
+    "tags": ["new-arrivals"],
+    "size": "M",
+    "stock": 100,
+    "images": ["https://images.unsplash.com/photo-1464983953574-0892a716854b"]
+  },
+  {
+    "name": "Teen Graphic T-Shirt",
+    "description": "Vibrant tee for teens, featuring cool graphics.",
+    "price": 599,
+    "category": "teens",
+    "tags": ["trending"],
+    "size": "L",
+    "stock": 75,
+    "images": ["https://images.unsplash.com/photo-1526171111038-6d7f7dc47b24"]
+  },
+  {
+    "name": "Elegant Black Skirt",
+    "description": "A must-have black skirt for formal occasions.",
+    "price": 849,
+    "category": "women",
+    "tags": ["classic"],
+    "size": "M",
+    "stock": 60,
+    "images": ["https://images.unsplash.com/photo-1516685018646-5499d0a7d27b"]
+  },
+  {
+    "name": "Cotton Polo Shirt",
+    "description": "Comfortable polo for men, perfect for casual events.",
+    "price": 699,
+    "category": "men",
+    "tags": ["trending"],
+    "size": "XL",
+    "stock": 110,
+    "images": ["https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e"]
+  },
+  {
+    "name": "Denim Jacket",
+    "description": "Classic denim jacket for teens.",
+    "price": 1599,
+    "category": "teens",
+    "tags": ["new-arrivals"],
+    "size": "M",
+    "stock": 40,
+    "images": ["https://images.unsplash.com/photo-1517486808906-6ca8b3f04846"]
+  },
+  {
+    "name": "Kid's Blue Shorts",
+    "description": "Light blue shorts for active kids.",
+    "price": 399,
+    "category": "kids",
+    "tags": ["summer"],
+    "size": "S",
+    "stock": 80,
+    "images": ["https://images.unsplash.com/photo-1512436991641-6745cdb1723f"]
+  },
+  {
+    "name": "Women's Lounge Pants",
+    "description": "Soft lounge pants for relaxing at home.",
+    "price": 699,
+    "category": "women",
+    "tags": ["classic"],
+    "size": "L",
+    "stock": 50,
+    "images": ["https://images.unsplash.com/photo-1465101162946-4377e57745c3"]
+  },
+  {
+    "name": "Men's Bomber Jacket",
+    "description": "Trendy bomber jacket for stylish outfits.",
+    "price": 2249,
+    "category": "men",
+    "tags": ["new-arrivals"],
+    "size": "XL",
+    "stock": 35,
+    "images": ["https://images.unsplash.com/photo-1514995669114-d1c1b5a2195e"]
+  },
+  {
+    "name": "Teen Sneakers",
+    "description": "Comfortable sneakers for teens, great for all seasons.",
+    "price": 1799,
+    "category": "teens",
+    "tags": ["trending"],
+    "size": "L",
+    "stock": 70,
+    "images": ["https://images.unsplash.com/photo-1469398715555-287335d0dc07"]
+  },
+  {
+    "name": "Girls Pink Dress",
+    "description": "Cute pink dress for kids.",
+    "price": 899,
+    "category": "kids",
+    "tags": ["new-arrivals"],
+    "size": "S",
+    "stock": 90,
+    "images": ["https://images.unsplash.com/photo-1526171111038-6d7f7dc47b24"]
+  },
+  {
+    "name": "Teens Hooded Sweatshirt",
+    "description": "Comfortable and warm hoodie for teens.",
+    "price": 1199,
+    "category": "teens",
+    "tags": ["classic"],
+    "size": "M",
+    "stock": 100,
+    "images": ["https://images.unsplash.com/photo-1517841905240-472988babdf9"]
+  },
+  {
+    "name": "Women’s Silk Scarf",
+    "description": "Elegant silk scarf for parties.",
+    "price": 649,
+    "category": "women",
+    "tags": ["formal"],
+    "size": "M",
+    "stock": 65,
+    "images": ["https://images.unsplash.com/photo-1514995669114-d1c1b5a2195e"]
+  },
+  {
+    "name": "Men's Leather Belt",
+    "description": "Premium leather belt for all occasions.",
+    "price": 700,
+    "category": "men",
+    "tags": ["classic"],
+    "size": "XL",
+    "stock": 85,
+    "images": ["https://images.unsplash.com/photo-1503342452485-86a097568a14"]
+  },
+  {
+    "name": "Kid's Camouflage Trousers",
+    "description": "Trendy camo trousers for kids.",
+    "price": 650,
+    "category": "kids",
+    "tags": ["trending"],
+    "size": "M",
+    "stock": 95,
+    "images": ["https://images.unsplash.com/photo-1516685018646-5499d0a7d27b"]
+  },
+  {
+    "name": "Women's Sports Top",
+    "description": "Activewear top for sports women.",
+    "price": 899,
+    "category": "women",
+    "tags": ["trending", "sports"],
+    "size": "S",
+    "stock": 70,
+    "images": ["https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e"]
+  },
+  {
+    "name": "Men's Checked Shirt",
+    "description": "Checked shirt for casual occasions.",
+    "price": 749,
+    "category": "men",
+    "tags": ["classic"],
+    "size": "L",
+    "stock": 100,
+    "images": ["https://images.unsplash.com/photo-1465101162946-4377e57745c3"]
+  },
+  {
+    "name": "Kids Pajama Set",
+    "description": "Soft pajama set for a cozy night's sleep.",
+    "price": 599,
+    "category": "kids",
+    "tags": ["classic"],
+    "size": "S",
+    "stock": 120,
+    "images": ["https://images.unsplash.com/photo-1464983953574-0892a716854b"]
+  }
+]
